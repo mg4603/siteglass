@@ -1,6 +1,6 @@
 [workspace]
 resolver = "2"
-members = ["crates/ui"]
+members = ["crates/proxy","crates/ui"]
 
 [workspace.dependencies]
 tokio = { version = "1.54.1", features = ["full"] }
