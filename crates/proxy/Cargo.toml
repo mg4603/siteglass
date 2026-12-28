@@ -6,3 +6,6 @@ edition = "2024"
 [dependencies]
 rcgen = { workspace = true }
 anyhow = { workspace = true }
+
+[dev-dependencies]
+x509-parser = "0.18.1"
