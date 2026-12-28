@@ -10,7 +10,7 @@ http-body-util = "0.1.5"
 tokio-rustls = "0.26.6"
 rustls = { version = "0.23.48", default-features = false, features = ["ring", "std"] }
 rustls-pemfile = "2.2.0"
-rcgen = "0.14.12"
+rcgen = { version = "0.14.12", features = ["pem"] }
 rusqlite = { version = "0.44.0", features = ["bundled"] }
 tokio-tungstenite = "0.30.0"
 httparse = "1.10.1"
